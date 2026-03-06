@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+build/
+coverage/
+
+# Logs and debug
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and secrets
+.env
+.env.local
+.env.production.local
+.env.development.local
+.env.test.local
+.env.*.local
+*.p12
+*.pem
+*.cert
+*.key
+
+# Editor and system files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+*.thumb
+*.db
