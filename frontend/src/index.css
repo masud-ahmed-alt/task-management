@@ -8,6 +8,8 @@
   --color-border: #e2e8f0;
   --color-text-main: #0f172a;
   --color-text-muted: #64748b;
+  --shadow-simple: 0 1px 3px 0 rgba(0, 0, 0, 0.02), 0 1px 2px -1px rgba(0, 0, 0, 0.02);
+  --shadow-simple-hover: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
 }
 
 @layer base {
@@ -17,11 +19,11 @@
 }
 
 .simple-card {
-  @apply bg-surface border border-border rounded-xl shadow-[0_1px_3px_0_rgba(0, 0, 0, 0.02), 0_1px_2px_-1px_rgba(0, 0, 0, 0.02)] transition-all;
+  @apply bg-surface border border-border rounded-xl shadow-simple transition-all;
 }
 
 .simple-card-hover {
-  @apply hover:shadow-[0_4px_6px_-1px_rgba(0, 0, 0, 0.1), 0_2px_4px_-2px_rgba(0, 0, 0, 0.1)] hover:border-slate-300;
+  @apply hover:shadow-simple-hover hover:border-slate-300;
 }
 
 .input-field {
